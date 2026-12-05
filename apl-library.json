@@ -1,0 +1,20 @@
+{
+  "name": "cuequivariance",
+  "package": "cuequivariance",
+  "version": "1.0.0",
+  "title": "مكتبة cuequivariance — مكتبة cuequivariance للغة APL للغة APL",
+  "description": "مكتبة cuequivariance للغة APL. كلمات عربية للغة APL تلف حزمة cuequivariance.",
+  "entry": "cuequivariance_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "cuequivariance"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "cuequivariance"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-cuequivariance"
+}
