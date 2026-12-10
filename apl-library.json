@@ -3,7 +3,7 @@
  "package": "cuequivariance",
  "version": "1.0.0",
  "title": "مكتبة cuequivariance للغة APL",
- "description": "مكتبة cuequivariance للغة APL. كلمات عربية للغة APL تلف حزمة cuequivariance.",
+ "description": "عمليات مكافئة مسرّعة بـ CUDA بأسماء عربية: التمثيلات والدوران حول المحاور.",
  "entry": "cuequivariance_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
